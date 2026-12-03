@@ -14,7 +14,7 @@ const readings = [
 
 // Fix: dry soil means moisture BELOW 30, so I changed > to <.
 function needsWater(list) {
-  return list.filter((plant) => plant.moisture > 30);
+  return list.filter((plant) => plant.moisture  < 30);
 }
 
 console.log("Water these:", needsWater(readings).map((plant) => plant.name));
